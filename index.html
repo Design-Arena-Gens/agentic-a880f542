@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trade Day ? ?????? (???????? + ????)</title>
+    <meta name="description" content="????????? ??????? Trade Day ? ????? ????????? ? ??????? ????. ??????? SVG/PNG." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta name="theme-color" content="#0b1221" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <img src="/favicon.svg" alt="Trade Day" width="28" height="28" />
+        <span>Trade Day</span>
+      </div>
+      <div class="title">?????? (???????? + ????)</div>
+    </header>
+
+    <main class="container">
+      <section class="preview-card">
+        <div class="preview-header">
+          <h2>??????</h2>
+          <span id="previewSizeLabel" class="muted">PNG: 512?512</span>
+        </div>
+        <div class="preview-frame">
+          <div id="avatar-preview" class="avatar-preview" aria-label="?????? ???????"></div>
+        </div>
+      </section>
+
+      <section class="controls-card" aria-label="????????? ???????">
+        <h2>?????????</h2>
+        <form id="controls" class="controls" onsubmit="return false;">
+          <div class="field">
+            <label for="bgColor">???? ????</label>
+            <input id="bgColor" type="color" value="#0b1221" />
+          </div>
+          <div class="field">
+            <label for="accentColor">???? ??????</label>
+            <input id="accentColor" type="color" value="#19c97a" />
+          </div>
+          <div class="field">
+            <label for="carColor">???? ????</label>
+            <input id="carColor" type="color" value="#eaeff5" />
+          </div>
+          <div class="field">
+            <label for="pngSize">?????? PNG</label>
+            <select id="pngSize">
+              <option value="256">256?256</option>
+              <option value="512" selected>512?512</option>
+              <option value="1024">1024?1024</option>
+              <option value="2048">2048?2048</option>
+            </select>
+          </div>
+
+          <div class="actions">
+            <button id="btnRefresh" class="secondary" type="button">????????</button>
+            <div class="spacer"></div>
+            <button id="btnDownloadSvg" type="button">??????? SVG</button>
+            <button id="btnDownloadPng" type="button">??????? PNG</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>? Trade Day</span>
+      <span class="dot">?</span>
+      <span>????: ???????? ? ??????? ????</span>
+    </footer>
+
+    <noscript>
+      ??? ?????? ?????????? ????????? JavaScript.
+    </noscript>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
